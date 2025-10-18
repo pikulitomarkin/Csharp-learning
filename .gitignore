@@ -374,3 +374,10 @@ FodyWeavers.xsd
 
 # JetBrains Rider
 *.sln.iml
+
+# Arquivos de segurança locais
+GITHUB_TOKEN.md
+*.token
+*.key
+.env
+.env.local
